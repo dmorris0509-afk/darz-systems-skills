@@ -6,8 +6,11 @@
 - Added `registry/schema.json` as the JSON Schema contract and `registry/README.md` documenting fields, status meanings, limitations, and update procedure.
 - Added `registry/validate.py`, a Python 3 standard-library validator invoked by `validate.sh`. It checks registry and schema JSON, required contract fields, unique identities, skill frontmatter alignment, safe source and dependency paths, evaluation-state consistency, and registry-to-folder parity.
 - Kept `validate.sh` as the shell syntax and registry-validation entry point; no third-party Python packages are required.
+- Added seven skill evaluation records, each with nominal, boundary, and adversarial walkthrough cases, rubric scores, observed outcomes, limitations, and remediation notes.
+- Recorded all seven evaluations as partially_evaluated; skill maturity remains working pending independent and field evidence.
+- Tested the Codex installer against a fresh temporary target and a pre-existing target; corrected a stray trailing delimiter exposed by the first execution test.
 - Updated the root README to document the registry and its validation requirements.
-- Registry initialization preserves unknowns: individual skill versions and skill-specific evaluation records remain unrecorded; repository ownership is not treated as proof of an individual steward assignment.
+- Registry initialization preserves unknowns: separate skill-level versions and formal per-skill release records remain unrecorded; repository ownership is not treated as proof of an individual steward assignment.
 - This is working registry groundwork, not a ratified governance standard or a formal tagged release.
 
 ## 0.2.0 — 2026-12-02

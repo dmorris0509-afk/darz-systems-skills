@@ -30,5 +30,3 @@ for dest in "${DESTS[@]}"; do
 done
 
 echo "Done. No application source files were changed."
-
----

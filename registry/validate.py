@@ -302,6 +302,10 @@ def validate(root: Path) -> int:
         )
         if status == "not_evaluated":
             require(score is None and not records, f"{where} is marked not_evaluated but contains evaluation results")
+        if status in {"partially_evaluated", "evaluated"}:
+            require(score is not None and bool(records), f"{where} has evaluation status without a score or evidence records")
+        for record_index, record in enumerate(records):
+            repository_file(root, record, f"{where}.evaluation.records[{record_index}]")
         if maturity in {"evaluated", "released", "adopted"}:
             require(status == "evaluated" and bool(records), f"{where} has elevated maturity without executed evaluation evidence")
         if maturity == "released":

@@ -38,7 +38,7 @@ The registry is an inventory and control surface. It does not independently prov
 
 ## Initial inventory qualifications
 
-At initialization, all seven skills are marked `working` because the skill files are present in the repository and can be inspected. Their separate skill-level versions have not been declared, so `version` is `null`. No per-skill evaluation evidence was entered into the registry at this time, so each evaluation status is `not_evaluated`. Empty release-history arrays mean no formal skill-specific release records have been registered; Git commit history still records repository changes.
+All seven skills remain `working`. Each has three executed model-based walkthroughs (nominal, boundary, adversarial) and a 0–20 review score recorded under `evaluations/`. The registry status is `partially_evaluated`, not `evaluated`, because independent evaluator, cross-model, runtime, and field evidence remain outstanding. Separate skill-level versions have not been declared, so `version` remains `null`. Empty release-history arrays mean no formal skill-specific release records have been registered; Git commit history still records repository changes.
 
 The GitHub account shown as maintainer is the repository owner. Individual skill stewards have not been separately confirmed. Do not treat repository ownership as proof of a distinct per-skill stewardship appointment.
 

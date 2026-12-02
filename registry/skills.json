@@ -34,9 +34,11 @@
         "templates/skill-evaluation.md"
       ],
       "evaluation": {
-        "status": "not_evaluated",
-        "score": null,
-        "records": []
+        "status": "partially_evaluated",
+        "score": 20,
+        "records": [
+          "evaluations/skill-foundry.md"
+        ]
       },
       "release_history": [],
       "release_history_note": "Formal skill-level versions and release tags have not been recorded; repository Git history remains the change record."
@@ -70,9 +72,11 @@
         "templates/offer-one-pager.md"
       ],
       "evaluation": {
-        "status": "not_evaluated",
-        "score": null,
-        "records": []
+        "status": "partially_evaluated",
+        "score": 19,
+        "records": [
+          "evaluations/asset-to-offer.md"
+        ]
       },
       "release_history": [],
       "release_history_note": "Formal skill-level versions and release tags have not been recorded; repository Git history remains the change record."
@@ -106,9 +110,11 @@
         "templates/product-brief.md"
       ],
       "evaluation": {
-        "status": "not_evaluated",
-        "score": null,
-        "records": []
+        "status": "partially_evaluated",
+        "score": 19,
+        "records": [
+          "evaluations/evidence-first-product-design.md"
+        ]
       },
       "release_history": [],
       "release_history_note": "Formal skill-level versions and release tags have not been recorded; repository Git history remains the change record."
@@ -140,9 +146,11 @@
       ],
       "dependencies": [],
       "evaluation": {
-        "status": "not_evaluated",
-        "score": null,
-        "records": []
+        "status": "partially_evaluated",
+        "score": 18,
+        "records": [
+          "evaluations/continuity-system-builder.md"
+        ]
       },
       "release_history": [],
       "release_history_note": "Formal skill-level versions and release tags have not been recorded; repository Git history remains the change record."
@@ -174,9 +182,11 @@
       ],
       "dependencies": [],
       "evaluation": {
-        "status": "not_evaluated",
-        "score": null,
-        "records": []
+        "status": "partially_evaluated",
+        "score": 18,
+        "records": [
+          "evaluations/premium-web-figma-design.md"
+        ]
       },
       "release_history": [],
       "release_history_note": "Formal skill-level versions and release tags have not been recorded; repository Git history remains the change record."
@@ -208,9 +218,11 @@
       ],
       "dependencies": [],
       "evaluation": {
-        "status": "not_evaluated",
-        "score": null,
-        "records": []
+        "status": "partially_evaluated",
+        "score": 19,
+        "records": [
+          "evaluations/city-dna-atlas.md"
+        ]
       },
       "release_history": [],
       "release_history_note": "Formal skill-level versions and release tags have not been recorded; repository Git history remains the change record."
@@ -242,9 +254,11 @@
       ],
       "dependencies": [],
       "evaluation": {
-        "status": "not_evaluated",
-        "score": null,
-        "records": []
+        "status": "partially_evaluated",
+        "score": 19,
+        "records": [
+          "evaluations/research-to-decision-brief.md"
+        ]
       },
       "release_history": [],
       "release_history_note": "Formal skill-level versions and release tags have not been recorded; repository Git history remains the change record."
