@@ -1,7 +1,7 @@
 # DAR-Z Systems Skills
 
 **Version:** 0.2.0  
-**Status:** Working release — Skill Foundry added; not a ratified constitutional standard  
+**Status:** Working release — Skill Foundry and initial registry layer; not a ratified constitutional standard  
 **Purpose:** A modular field library that helps coding agents and Super Intelligence (SI) workflows turn complex systems knowledge into usable products, credible evidence, and paid external outcomes.
 
 ## Why this exists
@@ -32,13 +32,19 @@ This library applies that pattern to DAR-Z's work. It is not a generic prompt pa
 | `city-dna-atlas` | Developing a place-based intelligence atlas or district-scale planning product | Evidence-led place profile, spatial themes, opportunity map specification |
 | `research-to-decision-brief` | Turning research, documents, and evidence into a defensible decision | Cited brief with findings, uncertainty, and decision implications |
 
+## Skill Registry
+
+The initial machine-readable registry is in `registry/skills.json`, with its contract in `registry/schema.json` and operating guidance in `registry/README.md`.
+
+The registry tracks canonical identity and paths, descriptions, version state, maturity, maintainer basis, source references, dependencies, evaluation status, and skill-level release history. Unknown values remain explicitly unrecorded. At initialization, the seven skills are marked `working`; no separate skill-level versions or executed per-skill evaluation records have been entered. The registry is an operational index, not a ratified governance standard.
+
 ## Installation
 
 Codex: `bash install.sh /path/to/project --codex`  
 Claude Code: `bash install.sh /path/to/project --claude`  
 Both: `bash install.sh /path/to/project --both`
 
-The installer copies skill folders and refuses to overwrite existing same-named skills. Run `bash validate.sh` to check skill metadata, folder/name alignment, duplicate names, template presence, and shell syntax. The validator discovers skill folders dynamically rather than requiring a hard-coded skill count.
+The installer copies skill folders and refuses to overwrite existing same-named skills. Run `bash validate.sh` from the repository root to check shell syntax and verify registry JSON, skill metadata, canonical paths, source references, declared dependencies, and registry-to-folder parity. Registry validation requires Python 3 and uses its standard library; no third-party Python packages are required.
 
 ## Recommended first sequence
 
@@ -58,8 +64,9 @@ This package does not create a repository, deploy software, publish content, or 
 - `AGENTS.md` — global agent selection and governance instructions
 - `skills/*/SKILL.md` — seven independent workflows, including Skill Foundry
 - `templates/` — product, offer, skill specification, and skill evaluation briefs
+- `registry/` — machine-readable skill index, JSON Schema, and operating guide
 - `install.sh` — local installer for Codex and Claude Code
-- `validate.sh` — dynamic package structure and metadata validator
+- `validate.sh` — package, metadata, registry, and path-alignment validator
 - `CHANGELOG.md` — release history
 
-The v0.2.0 update adds Skill Foundry and supporting templates and validation. It does not establish automatic reliability or external validation for every skill.
+The v0.2.0 baseline added Skill Foundry and supporting templates. The initial registry layer extends that working baseline; it does not establish automatic reliability or external validation for every skill.
