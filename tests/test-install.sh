@@ -13,6 +13,28 @@ for skill_dir in "$FIXTURE"/skills/*; do
 done
 [[ "$skill_count" -gt 0 ]] || { echo "No fixture skills found." >&2; exit 1; }
 
+# Use find rather than an ordinary shell glob: find includes dot-prefixed entries.
+assert_directory_empty() {
+  local directory="$1"
+  local context="$2"
+  [[ -d "$directory" ]] || return 0
+  local first_entry
+  first_entry="$(find "$directory" -mindepth 1 -maxdepth 1 -print -quit)"
+  if [[ -n "$first_entry" ]]; then
+    echo "$context: unexpected leftover entry: $first_entry" >&2
+    return 1
+  fi
+}
+
+# Prove the assertion helper notices a hidden staging-style directory.
+HIDDEN_PROBE="$TMP_ROOT/hidden-probe"
+mkdir -p "$HIDDEN_PROBE/.darz-install-stage.probe"
+if assert_directory_empty "$HIDDEN_PROBE" "Hidden-entry detector self-test" 2>/dev/null; then
+  echo "Hidden-entry detector failed to notice a dot-prefixed directory." >&2
+  exit 1
+fi
+rm -rf "$HIDDEN_PROBE"
+
 # A conflict in the second target must be caught before first-target installation.
 CONFLICT_TARGET="$TMP_ROOT/conflict"
 mkdir -p "$CONFLICT_TARGET/.claude/skills/continuity-system-builder"
@@ -74,15 +96,7 @@ PATH="$TMP_ROOT/shims:$PATH" DARZ_CP_COUNT="$TMP_ROOT/cp.count" DARZ_REAL_CP="$R
 copy_status=$?
 set -e
 [[ "$copy_status" -ne 0 ]] || { echo "Expected injected copy failure." >&2; exit 1; }
-if [[ -d "$FAIL_TARGET/.agents/skills" ]]; then
-  for path in "$FAIL_TARGET/.agents/skills"/*; do
-    [[ -e "$path" ]] || continue
-    case "$(basename "$path")" in
-      .darz-install-stage.*) echo "Staging directory leaked: $path" >&2; exit 1 ;;
-      *) echo "Partial skill install after staging failure: $path" >&2; exit 1 ;;
-    esac
-  done
-fi
+assert_directory_empty "$FAIL_TARGET/.agents/skills" "Staging-failure cleanup check"
 # Inject a commit-time move failure after one skill has been moved. The EXIT
 # rollback must remove the earlier moved folder and clean the stage directory.
 ROLLBACK_TARGET="$TMP_ROOT/commit-failure"
@@ -107,14 +121,6 @@ PATH="$TMP_ROOT/mv-shims:$PATH" DARZ_MV_COUNT="$TMP_ROOT/mv.count" DARZ_REAL_MV=
 move_status=$?
 set -e
 [[ "$move_status" -ne 0 ]] || { echo "Expected injected commit failure." >&2; exit 1; }
-if [[ -d "$ROLLBACK_TARGET/.agents/skills" ]]; then
-  for path in "$ROLLBACK_TARGET/.agents/skills"/*; do
-    [[ -e "$path" ]] || continue
-    case "$(basename "$path")" in
-      .darz-install-stage.*) echo "Staging directory leaked after rollback: $path" >&2; exit 1 ;;
-      *) echo "Installed folder remained after rollback: $path" >&2; exit 1 ;;
-    esac
-  done
-fi
+assert_directory_empty "$ROLLBACK_TARGET/.agents/skills" "Commit-rollback cleanup check"
 
-echo "Installer tests passed: all-target preflight, dual-target completeness, overwrite refusal, staging cleanup, and commit rollback."
+echo "Installer tests passed: all-target preflight, dual-target completeness, overwrite refusal, hidden-entry detection, staging cleanup, and commit rollback."

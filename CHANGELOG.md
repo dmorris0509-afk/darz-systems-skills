@@ -20,6 +20,7 @@
 - This is working registry groundwork, not a ratified governance standard or a formal tagged release.
 - Added a hash-verification script, reviewer submission guide, and structured GitHub human-review issue form; human adjudication remains outstanding.
 - Hardened installation with all-target preflight, staged copies, rollback of newly committed folders on failure, and installer regression tests.
+- Strengthened installer cleanup assertions to inspect hidden directory entries and self-test detection of dot-prefixed staging artifacts.
 - Added GitHub Actions validation for pushes to main, pull requests, and manual runs.
 - Recorded the licensing decision as unresolved; no license was selected or implied, and public visibility is not described as a reuse grant.
 
