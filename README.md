@@ -1,14 +1,14 @@
 # DAR-Z Systems Skills
 
-**Version:** 0.1.0  
-**Status:** Initial working release — not a ratified constitutional standard  
+**Version:** 0.2.0  
+**Status:** Working release — Skill Foundry added; not a ratified constitutional standard  
 **Purpose:** A modular field library that helps coding agents and Super Intelligence (SI) workflows turn complex systems knowledge into usable products, credible evidence, and paid external outcomes.
 
 ## Why this exists
 
 The reference pattern is a collection of independent `SKILL.md` folders. Each skill teaches an agent one repeatable workflow and can be installed without adopting the entire library.
 
-This library applies that pattern to DAR-Z's actual work. It is not a generic prompt pack and it is not a new operating system. It is a small set of reusable work instructions designed to produce inspectable artifacts.
+This library applies that pattern to DAR-Z's work. It is not a generic prompt pack and it is not a new operating system. It is a small set of reusable work instructions designed to produce inspectable artifacts.
 
 ## Operating doctrine
 
@@ -24,6 +24,7 @@ This library applies that pattern to DAR-Z's actual work. It is not a generic pr
 
 | Skill | Use it when | Primary output |
 |---|---|---|
+| `skill-foundry` | Designing, evaluating, versioning, or releasing new reusable agent skills | Skill specification, evaluation record, and release decision |
 | `asset-to-offer` | An existing asset needs a buyer, funder, partner, or paying use case | Buyer-specific offer and next external ask |
 | `evidence-first-product-design` | Turning a framework or service into a usable product or workflow | Product brief, user journey, evidence requirements, acceptance criteria |
 | `continuity-system-builder` | Designing or implementing institutional continuity services | Layered architecture, service boundaries, records, test plan |
@@ -37,7 +38,7 @@ Codex: `bash install.sh /path/to/project --codex`
 Claude Code: `bash install.sh /path/to/project --claude`  
 Both: `bash install.sh /path/to/project --both`
 
-The installer copies skill folders and refuses to overwrite existing same-named skills.
+The installer copies skill folders and refuses to overwrite existing same-named skills. Run `bash validate.sh` to check skill metadata, folder/name alignment, duplicate names, template presence, and shell syntax. The validator discovers skill folders dynamically rather than requiring a hard-coded skill count.
 
 ## Recommended first sequence
 
@@ -46,16 +47,19 @@ The installer copies skill folders and refuses to overwrite existing same-named 
 3. Use `premium-web-figma-design` only when a buyer-facing interface is needed.
 4. Use `research-to-decision-brief` to substantiate claims.
 5. Use continuity or city-atlas skills only when the paid or validated work requires them.
+6. Use `skill-foundry` when a repeatable workflow is ready to become a maintained skill.
 
 ## Boundaries
 
-This package does not create a repository, deploy software, publish content, or install itself. A skill output is not proof of implementation, validation, funding, certification, or adoption. Distinguish proposed, documented, implemented, tested, released, and ratified states.
+This package does not create a repository, deploy software, publish content, or install itself. A skill output is not proof of implementation, validation, funding, certification, or adoption. Distinguish proposed, documented, implemented, tested, released, and ratified states. Skill evaluation scores support review but are not guarantees of reliability.
 
 ## Package contents
 
 - `AGENTS.md` — global agent selection and governance instructions
-- `skills/*/SKILL.md` — six independent workflows
-- `templates/` — reusable product and offer briefs
+- `skills/*/SKILL.md` — seven independent workflows, including Skill Foundry
+- `templates/` — product, offer, skill specification, and skill evaluation briefs
 - `install.sh` — local installer for Codex and Claude Code
-- `validate.sh` — package structure validation
+- `validate.sh` — dynamic package structure and metadata validator
 - `CHANGELOG.md` — release history
+
+The v0.2.0 update adds Skill Foundry and supporting templates and validation. It does not establish automatic reliability or external validation for every skill.
