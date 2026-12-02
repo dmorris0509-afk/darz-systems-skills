@@ -1,0 +1,36 @@
+name: Repository validation
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: validation-${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Validate registry and installer
+        run: bash validate.sh
+
+      - name: Run deterministic regression checks
+        run: PYTHONDONTWRITEBYTECODE=1 python3 evaluations/check-regressions.py
+
+      - name: Verify human-review source snapshots
+        run: python3 evaluations/verify-human-review-snapshots.py

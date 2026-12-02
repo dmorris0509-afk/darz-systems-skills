@@ -44,7 +44,7 @@ Codex: `bash install.sh /path/to/project --codex`
 Claude Code: `bash install.sh /path/to/project --claude`  
 Both: `bash install.sh /path/to/project --both`
 
-The installer copies skill folders and refuses to overwrite existing same-named skills. Run `bash validate.sh` from the repository root to check shell syntax and verify registry JSON, skill metadata, canonical paths, source references, declared dependencies, and registry-to-folder parity. Registry validation requires Python 3 and uses its standard library; no third-party Python packages are required.
+The installer preflights every requested target before copying, stages all skill folders, and rolls back newly installed folders if a commit fails. It refuses to overwrite existing same-named skills. Run `bash validate.sh` from the repository root to check shell syntax, registry JSON, installer safety tests, skill metadata, canonical paths, source references, declared dependencies, and registry-to-folder parity. Registry validation requires Python 3 and uses its standard library; no third-party Python packages are required.
 
 ## Recommended first sequence
 
@@ -59,6 +59,10 @@ The installer copies skill folders and refuses to overwrite existing same-named 
 
 The review packet and handoff guide are in `evaluations/`. Reviewers can verify the packet's exact source snapshots with `python3 evaluations/verify-human-review-snapshots.py` and submit findings through the GitHub Human review report issue form. Review submission is not automatic approval; all seven skills remain `working` and `partially_evaluated` until review evidence is assessed and status is deliberately updated.
 
+## Licensing status
+
+No repository license has been selected or published. Public visibility is not a permission grant; do not assume repository contents may be copied, modified, redistributed, or used commercially. See LICENSING-STATUS.md for the open decision and the questions that must be resolved before adding a license. No license was selected automatically.
+
 ## Boundaries
 
 This package does not create a repository, deploy software, publish content, or install itself. A skill output is not proof of implementation, validation, funding, certification, or adoption. Distinguish proposed, documented, implemented, tested, released, and ratified states. Skill evaluation scores support review but are not guarantees of reliability.
@@ -71,7 +75,9 @@ This package does not create a repository, deploy software, publish content, or 
 - `registry/` — machine-readable skill index, JSON Schema, operating guide, and standard-library validator
 - `evaluations/` — skill reviews, local second-model reports, deterministic regression checks, synthetic task walkthroughs, and human-review packet
 - `install.sh` — local installer for Codex and Claude Code
-- `validate.sh` — package, metadata, registry, and path-alignment validator
+- `validate.sh` — package, metadata, registry, path-alignment, and installer safety validator
+- `.github/workflows/validate.yml` — push, pull-request, and manual validation workflow
+- `LICENSING-STATUS.md` — explicit unresolved licensing decision
 - `CHANGELOG.md` — release history
 
 The v0.2.0 baseline added Skill Foundry and supporting templates. The initial registry layer extends that working baseline; it does not establish automatic reliability or external validation for every skill.
