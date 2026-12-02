@@ -47,4 +47,8 @@
 - Reviewer: ChatGPT — model-based instruction review
 - Next review date: After remediation and independent retest
 
+## Post-review remediation — 2026-12-02
+
+Added an explicit rule that model scores cannot be the sole basis for adverse rights/eligibility decisions, with accountable human review, evidence review, override, reasons, correction/appeal, and a mandatory product-brief deliverable. The product brief template now has a dedicated human decision-boundary section and acceptance test. The template section was added after the last isolated Gemma3 retest, so this final addition has not been independently retested. Gemma3's earlier second-model output repeatedly failed to recognize the explicit source requirement; this disagreement is preserved and awaits human adjudication.
+
 **Scope note:** This review does not validate a live product, accessibility implementation, privacy program, or production security controls.

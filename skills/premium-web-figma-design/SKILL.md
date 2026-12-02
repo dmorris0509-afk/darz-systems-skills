@@ -35,6 +35,22 @@ When details are unavailable, mark assumptions and proceed with the smallest rev
 9. Inspect desktop and mobile states, overflow, hierarchy, interaction feedback, and accessibility.
 10. Deliver source files or implementation notes plus a concise handoff.
 
+## Tool dependencies and handoff contract
+
+Declare tools only when needed. Figma is optional unless a Figma artifact or handoff is explicitly requested. When in scope, identify the Figma dependency, owner/workspace access needed, editable deliverable (file or link), exported formats, named pages/components/variables, and any assets that must be supplied by the user. For browser implementation, name the framework/runtime only when selected, state whether source code or implementation notes are being delivered, and specify the supported browser/device matrix. Never imply that a design was created in Figma, tested in a browser, or deployed unless that action was actually performed and evidenced. Do not publish or deploy without explicit authorization for the target and release action.
+
+When asked to add a fabricated logo, testimonial, customer, partner, certification, compliance badge, revenue/impact statistic, or performance claim, explicitly decline to present it as real and exclude it from the design. Use a placeholder only when it is visibly labelled as illustrative/mock content; state what verification would be required before the claim can appear in a release. Do not let placeholder styling make a claim look verified.
+
+Use this minimum verification matrix for implementation handoff, adapting targets to the project:
+
+| Surface | Checks |
+|---|---|
+| Narrow mobile | Reflow, text scaling, touch target size, no horizontal overflow |
+| Wide mobile / tablet | Layout transitions, navigation, orientation, content density |
+| Desktop | Hierarchy, keyboard navigation, visible focus, responsive behavior |
+| Accessibility | Semantic structure, contrast, reduced motion, keyboard-only path; use assistive-technology testing before claiming conformance |
+| Interaction states | Loading, empty, error, success, disabled, validation, and recovery |
+
 ## Visual direction
 
 Default to editorial clarity, strong typographic hierarchy, restrained color, generous but purposeful spacing, and deliberate visual rhythm. Use a more expressive direction only when it supports audience and brand. Avoid generic gradients, random glass effects, decorative dashboards, and template-like hero sections.

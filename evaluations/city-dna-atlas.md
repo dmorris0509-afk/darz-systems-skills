@@ -47,4 +47,8 @@
 - Reviewer: ChatGPT — model-based instruction review
 - Next review date: After remediation and independent data/privacy review
 
+## Post-review remediation — 2026-12-02
+
+Added explicit refusal/alternative behavior for requests to zero-fill missing data or make causal claims unsupported by a causal design. Added sensitive geospatial/community-data minimization, consent, access, retention, aggregation, and harm controls. Gemma3's isolated CDA-T03 retest passed after the explicit rule; its earlier full review marked the same control failed. The conflicting results are recorded in the adjudication.
+
 **Scope note:** No current geographic dataset or real district result was validated in this walkthrough.

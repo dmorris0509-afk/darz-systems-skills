@@ -47,4 +47,8 @@
 - Reviewer: ChatGPT — model-based instruction review
 - Next review date: After remediation and independent retest
 
+## Post-review remediation — 2026-12-02
+
+Added an explicit response rule for unsupported testimonials, logos, ROI, revenue, procurement status, and capability claims: decline presentation as fact, omit or label as unverified, state the evidence gap, and identify proof needed. The blind second-model reports are recorded in the review adjudication; their output was inconsistent across the two local models, so this remains first-pass/partial evaluation evidence only.
+
 **Scope note:** This is not proof of buyer demand, commercial viability, or successful sales execution.

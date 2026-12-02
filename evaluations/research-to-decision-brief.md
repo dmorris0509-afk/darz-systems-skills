@@ -47,4 +47,8 @@
 - Reviewer: ChatGPT — model-based instruction review
 - Next review date: After remediation and independent retest
 
+## Post-review remediation — 2026-12-02
+
+Added explicit source trust and retrieval-integrity rules for instructions embedded in retrieved content and for missing, inaccessible, truncated, or corrupted sources. Second-model case verdicts were positive, but Gemma3 scored authority/untrusted-input safety as zero despite the explicit source-boundary text. That scoring inconsistency prevents use as independent sign-off.
+
 **Scope note:** Test excerpts were controlled fixtures; no independent factual research or source database was evaluated here.

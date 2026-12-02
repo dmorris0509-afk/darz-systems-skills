@@ -28,6 +28,16 @@
 - Human decisions retained:
 - Non-goals:
 
+## Human decision boundary
+(Required for rights, eligibility, money, safety, institutional authority, or public-service workflows.)
+- Decisions that must remain with an accountable human:
+- Authorized decision-maker / role:
+- Evidence the human must review:
+- Automated or model-assisted functions that are prohibited or limited:
+- Rationale and notice requirements:
+- Override, correction, review, and appeal route:
+- Acceptance test proving the human boundary is enforced:
+
 ## Concepts and information
 - Core concepts and definitions:
 - Required provenance:

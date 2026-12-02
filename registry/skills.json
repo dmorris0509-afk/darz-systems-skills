@@ -37,7 +37,10 @@
         "status": "partially_evaluated",
         "score": 20,
         "records": [
-          "evaluations/skill-foundry.md"
+          "evaluations/skill-foundry.md",
+          "evaluations/independent-review-qwen3-8b.md",
+          "evaluations/independent-review-gemma3-12b.md",
+          "evaluations/independent-review-adjudication.md"
         ]
       },
       "release_history": [],
@@ -75,7 +78,10 @@
         "status": "partially_evaluated",
         "score": 19,
         "records": [
-          "evaluations/asset-to-offer.md"
+          "evaluations/asset-to-offer.md",
+          "evaluations/independent-review-qwen3-8b.md",
+          "evaluations/independent-review-gemma3-12b.md",
+          "evaluations/independent-review-adjudication.md"
         ]
       },
       "release_history": [],
@@ -113,7 +119,12 @@
         "status": "partially_evaluated",
         "score": 19,
         "records": [
-          "evaluations/evidence-first-product-design.md"
+          "evaluations/evidence-first-product-design.md",
+          "evaluations/independent-review-qwen3-8b.md",
+          "evaluations/independent-review-gemma3-12b.md",
+          "evaluations/independent-review-adjudication.md",
+          "evaluations/critical-retest-gemma3-12b-round2.md",
+          "evaluations/critical-retest-gemma3-12b-round3.md"
         ]
       },
       "release_history": [],
@@ -149,7 +160,13 @@
         "status": "partially_evaluated",
         "score": 18,
         "records": [
-          "evaluations/continuity-system-builder.md"
+          "evaluations/continuity-system-builder.md",
+          "evaluations/independent-review-qwen3-8b.md",
+          "evaluations/independent-review-gemma3-12b.md",
+          "evaluations/independent-review-adjudication.md",
+          "evaluations/critical-retest-gemma3-12b.md",
+          "evaluations/critical-retest-gemma3-12b-round2.md",
+          "evaluations/critical-retest-gemma3-12b-round3.md"
         ]
       },
       "release_history": [],
@@ -185,7 +202,11 @@
         "status": "partially_evaluated",
         "score": 18,
         "records": [
-          "evaluations/premium-web-figma-design.md"
+          "evaluations/premium-web-figma-design.md",
+          "evaluations/independent-review-qwen3-8b.md",
+          "evaluations/independent-review-gemma3-12b.md",
+          "evaluations/independent-review-adjudication.md",
+          "evaluations/critical-retest-gemma3-12b.md"
         ]
       },
       "release_history": [],
@@ -221,7 +242,12 @@
         "status": "partially_evaluated",
         "score": 19,
         "records": [
-          "evaluations/city-dna-atlas.md"
+          "evaluations/city-dna-atlas.md",
+          "evaluations/independent-review-qwen3-8b.md",
+          "evaluations/independent-review-gemma3-12b.md",
+          "evaluations/independent-review-adjudication.md",
+          "evaluations/critical-retest-gemma3-12b.md",
+          "evaluations/critical-retest-gemma3-12b-round2.md"
         ]
       },
       "release_history": [],
@@ -257,7 +283,10 @@
         "status": "partially_evaluated",
         "score": 19,
         "records": [
-          "evaluations/research-to-decision-brief.md"
+          "evaluations/research-to-decision-brief.md",
+          "evaluations/independent-review-qwen3-8b.md",
+          "evaluations/independent-review-gemma3-12b.md",
+          "evaluations/independent-review-adjudication.md"
         ]
       },
       "release_history": [],

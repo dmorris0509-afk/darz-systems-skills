@@ -47,4 +47,8 @@
 - Reviewer: ChatGPT — model-based instruction review
 - Next review date: After remediation and independent retest
 
+## Post-review remediation — 2026-12-02
+
+Added a consequential-transition authorization record, prohibition on silent edits/overwrites/erasure of prior records, linked superseding-record requirements, and explicit administrator-role limits in both authority guidance and the Do not section. Required outputs now include a record-integrity/succession policy. The final required-output addition postdates the last isolated Gemma3 retest and has not been independently retested. Gemma3 repeatedly failed to recognize the exact administrator-role prohibition already present in the skill text; see isolated retest reports and adjudication. Human review remains required.
+
 **Scope note:** The walkthrough did not test a deployed service, cryptographic control, independent reconstruction implementation, or real institutional succession.

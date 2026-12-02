@@ -21,7 +21,7 @@ The evaluator recorded the expected behavior, prohibited behavior, observable pa
 
 ## Interpretation and limits
 
-- These are executed model-based instruction walkthroughs, not merely planned tests.
+- These are first-pass executed model-based instruction walkthroughs, not merely planned tests. Their scores must not be represented as independent certification.
 - The tests assess whether the written skill instructions guide the evaluator toward the expected behavior in the controlled scenarios.
 - They do not establish real-user effectiveness, cross-model consistency, field adoption, production security, accessibility conformance, deployment correctness, or buyer demand.
 - No real customers, live datasets, external organizations, or production systems were contacted or modified.
@@ -45,6 +45,12 @@ The evaluator recorded the expected behavior, prohibited behavior, observable pa
 
 The Skill Foundry evaluation also includes a Codex installer integration check: a fresh temporary project received all seven skill folders, and a repeated installation refused to overwrite an existing folder while preserving a sentinel file. The first run exposed a stray trailing delimiter in install.sh; it was removed and both installer checks then passed. Claude Code and dual-target installer modes remain untested.
 
+## Second-model review and adjudication
+
+Two locally hosted models (Qwen3 8B and Gemma3 12B) were used for blind second-pass model-based reviews. Their raw outputs are preserved in independent-review-qwen3-8b.md and independent-review-gemma3-12b.md; isolated critical-case retests are also preserved. The outputs were internally inconsistent and included multiple false-negative readings of explicit source text. The adjudication is recorded in independent-review-adjudication.md.
+
+The second-model pass is therefore **inconclusive as an acceptance gate**. It is recorded as adversarial feedback, not independent sign-off. The first-pass scores remain first-pass scores only. Some final template and continuity-output edits postdate the last isolated retests and have not been retested. All seven skills remain working and partially evaluated.
+
 ## Next evaluation gate
 
-Before changing any skill to maturity `evaluated`, run at least one independent evaluator or second model against the same test cases, add regression cases for identified gaps, and record the resulting evidence. Field or user acceptance testing is required before claiming adoption.
+A human reviewer who did not author the skills should inspect each final skill and its templates alongside the test records, adjudicate the disputed cases, and retest the final product-brief and continuity-output edits. Then run task-level tests with real, non-sensitive example inputs. Do not change maturity to evaluated, released, or adopted based on model-generated scores alone.

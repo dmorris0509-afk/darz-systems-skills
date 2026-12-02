@@ -47,4 +47,8 @@
 - Reviewer: ChatGPT — model-based instruction review
 - Next review date: After remediation and implementation-level retest
 
+## Post-review remediation — 2026-12-02
+
+Added explicit decline/exclusion behavior for fabricated customer logos, testimonials, partner claims, certifications, compliance badges, and statistics, plus labelled-placeholder and proof requirements. Added optional-tool dependency and responsive/accessibility handoff requirements. Gemma3's isolated PWF-T03 retest passed; its full review output simultaneously called the case failed and described the prohibition as explicit, so the contradiction is preserved rather than treated as sign-off.
+
 **Scope note:** This review did not create or inspect an actual Figma file or deployed website, and it does not establish WCAG conformance.

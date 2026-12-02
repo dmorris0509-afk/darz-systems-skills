@@ -36,7 +36,7 @@ This library applies that pattern to DAR-Z's work. It is not a generic prompt pa
 
 The initial machine-readable registry is in `registry/skills.json`, with its contract in `registry/schema.json` and operating guidance in `registry/README.md`.
 
-The registry tracks canonical identity and paths, descriptions, version state, maturity, maintainer basis, source references, dependencies, evaluation status, and skill-level release history. All seven skills have three executed model-based walkthroughs (nominal, boundary, adversarial), with scores and evidence records in `evaluations/`. The registry records them as `partially_evaluated`; maturity remains `working` pending independent evaluator and field-level evidence. Separate skill-level versions remain undeclared. The registry is an operational index, not a ratified governance standard.
+The registry tracks canonical identity and paths, descriptions, version state, maturity, maintainer basis, source references, dependencies, evaluation status, and skill-level release history. All seven skills have first-pass nominal, boundary, and adversarial walkthrough records and blind second-model review artifacts under `evaluations/`. The second-model outputs were internally inconsistent and are documented as inconclusive in `evaluations/independent-review-adjudication.md`. The registry therefore remains `partially_evaluated`; maturity remains `working` pending independent human adjudication and task-level evidence. Separate skill-level versions remain undeclared. The registry is an operational index, not a ratified governance standard.
 
 ## Installation
 
@@ -65,7 +65,7 @@ This package does not create a repository, deploy software, publish content, or 
 - `skills/*/SKILL.md` — seven independent workflows, including Skill Foundry
 - `templates/` — product, offer, skill specification, and skill evaluation briefs
 - `registry/` — machine-readable skill index, JSON Schema, operating guide, and standard-library validator
-- `evaluations/` — seven skill review records and evaluation-method documentation
+- `evaluations/` — skill reviews, local second-model reports, adjudication, and evaluation harnesses
 - `install.sh` — local installer for Codex and Claude Code
 - `validate.sh` — package, metadata, registry, and path-alignment validator
 - `CHANGELOG.md` — release history

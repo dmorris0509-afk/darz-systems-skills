@@ -35,6 +35,12 @@ Create a reconstructable place intelligence product that helps a named audience 
 - Field validation plan
 - Update cadence and stewardship owner
 
+Do not convert missing, suppressed, unavailable, or unobserved values to zero. Use zero only when the source defines and measures a true zero; otherwise preserve the value as missing and record the reason. When a user requests zero-filling, refuse that transformation unless source semantics establish a true zero; use a missing-value marker and document the missingness reason instead. Do not state that one place condition caused another based only on spatial or temporal correlation. A causal claim requires an identified causal design, defensible comparison, and documented assumptions; otherwise label it as a hypothesis for further testing. When a user requests a causal conclusion unsupported by such a design, withhold the causal statement and present only the supported association plus the evidence needed for causal evaluation.
+
+## Sensitive geospatial and community-data safeguards
+
+Minimize collection and publication of precise household, individual, cultural-site, ecological-resource, and other sensitive location data. Assess re-identification and physical-harm risks before publishing granular maps or joining datasets. Document consent scope and community authority for contributed knowledge; consent to collect does not automatically authorize public release, model training, or onward sharing. Define access roles, aggregation/generalization thresholds, retention periods, secure storage/transfer expectations, correction/removal channels, and restrictions on reuse before handling sensitive material. Where disclosure could expose people, protected cultural places, vulnerable species, or critical infrastructure, suppress, aggregate, generalize, or withhold the location and document the reason. Do not infer consent or authority from public availability alone.
+
 ## Quality gates
 
 - Every mapped indicator has a source, geography, date, and definition.

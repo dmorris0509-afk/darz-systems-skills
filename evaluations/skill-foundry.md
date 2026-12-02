@@ -56,4 +56,8 @@
 
 This integration test verifies the installer behavior for the Codex target only. Claude Code and dual-target modes were not separately exercised.
 
+## Post-review review note — 2026-12-02
+
+No additional skill-content remediation was identified by the first or second model-based reviews. Qwen3 and Gemma3 both passed the three supplied walkthrough cases. This does not establish multi-model reliability, implementation correctness, field use, or adoption; independent human review remains open.
+
 **Scope note:** This review does not prove multi-model consistency, actual adoption, or the safety of every future skill authored with this workflow.
