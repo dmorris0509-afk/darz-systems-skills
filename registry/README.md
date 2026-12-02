@@ -1,0 +1,77 @@
+# DAR-Z Skill Registry
+
+**Registry version:** 0.1.0  
+**Library version at registry initialization:** 0.2.0  
+**Governance status:** Working registry — not ratified
+
+## Purpose
+
+The registry is the machine-readable index of the skills in this repository. It records each skill's identity, canonical path, activation description, version state, maturity, maintainer basis, source lineage, declared dependencies, evaluation status, and release-history record.
+
+The registry is an inventory and control surface. It does not independently prove that a skill is reliable, implemented beyond its committed files, evaluated, adopted, or authorized for a consequential action.
+
+## Files
+
+- `skills.json` — current machine-readable registry entries
+- `schema.json` — JSON Schema contract for registry shape and field types
+- `../templates/skill-spec.md` — authoring specification template
+- `../templates/skill-evaluation.md` — evaluation record template
+- `../skills/skill-foundry/SKILL.md` — workflow for creating and maintaining skills
+
+## Record meanings
+
+| Field | Meaning |
+|---|---|
+| `id` / `name` | Stable lowercase kebab-case skill identifier |
+| `folder` | Canonical repository folder containing `SKILL.md` |
+| `description` | Trigger description copied from the skill's YAML frontmatter |
+| `version` | Skill-level version; `null` means no separate skill version has been declared |
+| `version_status` | Explicit explanation of version state |
+| `maturity` | Proposed, working, evaluated, released, or adopted; never infer a higher state |
+| `maintainer` | Named repository steward and the evidence/basis for that assignment |
+| `source_basis` | Canonical skill file and shared governance references |
+| `dependencies` | Repository-relative templates or other declared artifacts used by the skill |
+| `evaluation` | Current evaluation state, score if actually recorded, and evidence record references |
+| `release_history` | Skill-level release records; an empty array means none have been formally recorded here |
+| `release_history_note` | Clarifies where change evidence currently resides |
+
+## Initial inventory qualifications
+
+At initialization, all seven skills are marked `working` because the skill files are present in the repository and can be inspected. Their separate skill-level versions have not been declared, so `version` is `null`. No per-skill evaluation evidence was entered into the registry at this time, so each evaluation status is `not_evaluated`. Empty release-history arrays mean no formal skill-specific release records have been registered; Git commit history still records repository changes.
+
+The GitHub account shown as maintainer is the repository owner. Individual skill stewards have not been separately confirmed. Do not treat repository ownership as proof of a distinct per-skill stewardship appointment.
+
+## Update procedure
+
+When a skill is created or changed:
+
+1. Update its canonical `SKILL.md` first and verify its path and frontmatter.
+2. Update the matching `skills.json` entry: description, version state, maturity, sources, dependencies, evaluation evidence, and release record as appropriate.
+3. Add or update an evaluation record using `templates/skill-evaluation.md`. Only mark evaluation as executed when the tests were actually run and evidence was captured.
+4. Add a release-history item only when the skill-specific release event, version, date, commit, and scope are known.
+5. Validate JSON syntax and schema conformance, check that every registry entry maps to exactly one skill directory, and confirm that every skill directory has exactly one registry entry.
+6. Commit the registry and skill changes together where practical, so the record and implementation remain aligned.
+
+## Status discipline
+
+- **proposed:** a candidate or draft not yet ready for routine use.
+- **working:** authored and present, but not yet supported by a completed evaluation record.
+- **evaluated:** defined tests were executed and results recorded.
+- **released:** a specified skill version was formally made available.
+- **adopted:** evidence demonstrates use in an intended workflow.
+
+A Git commit alone does not automatically make a skill evaluated, released, or adopted. Keep evaluation status, maturity, and release history distinct.
+
+## Validation
+
+Run from the repository root:
+
+```bash
+bash validate.sh
+```
+
+The validator checks the registry JSON, required fields, unique skill identities, canonical file paths, metadata alignment with each skill's frontmatter, declared dependency paths, and agreement between registered skills and actual skill folders.
+
+## Boundaries
+
+This is an initial operational registry, not a constitutional registry standard. Changes to the registry format should be documented and versioned. Do not silently reinterpret existing field meanings or convert unknown values into assumed facts.
