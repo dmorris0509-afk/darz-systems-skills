@@ -1,0 +1,253 @@
+{
+  "registry_version": "0.1.0",
+  "library_version": "0.2.0",
+  "last_updated": "2026-12-02",
+  "governance_status": "working_registry_not_ratified",
+  "entries": [
+    {
+      "id": "skill-foundry",
+      "name": "skill-foundry",
+      "folder": "skills/skill-foundry",
+      "description": "Design, author, evaluate, version, and maintain reusable agent skills from verified source material and clearly scoped workflows. Use when creating a new SKILL.md, improving an existing skill, or preparing a skill package for release.",
+      "version": null,
+      "version_status": "no_skill_level_version_declared",
+      "maturity": "working",
+      "maintainer": {
+        "name": "dmorris0509-afk",
+        "basis": "GitHub repository owner",
+        "assignment_status": "individual_skill_steward_not_separately_confirmed"
+      },
+      "source_basis": [
+        {
+          "kind": "canonical_definition",
+          "path": "skills/skill-foundry/SKILL.md",
+          "relationship": "current skill definition"
+        },
+        {
+          "kind": "shared_guidance",
+          "path": "AGENTS.md",
+          "relationship": "shared agent and governance instructions"
+        }
+      ],
+      "dependencies": [
+        "templates/skill-spec.md",
+        "templates/skill-evaluation.md"
+      ],
+      "evaluation": {
+        "status": "not_evaluated",
+        "score": null,
+        "records": []
+      },
+      "release_history": [],
+      "release_history_note": "Formal skill-level versions and release tags have not been recorded; repository Git history remains the change record."
+    },
+    {
+      "id": "asset-to-offer",
+      "name": "asset-to-offer",
+      "folder": "skills/asset-to-offer",
+      "description": "Convert an existing capability, framework, prototype, dataset, or body of work into a buyer-specific paid offer or funded pilot. Use when the next problem is demand, customer fit, packaging, pricing, outreach, or external validation—not when the user merely wants more architecture.",
+      "version": null,
+      "version_status": "no_skill_level_version_declared",
+      "maturity": "working",
+      "maintainer": {
+        "name": "dmorris0509-afk",
+        "basis": "GitHub repository owner",
+        "assignment_status": "individual_skill_steward_not_separately_confirmed"
+      },
+      "source_basis": [
+        {
+          "kind": "canonical_definition",
+          "path": "skills/asset-to-offer/SKILL.md",
+          "relationship": "current skill definition"
+        },
+        {
+          "kind": "shared_guidance",
+          "path": "AGENTS.md",
+          "relationship": "shared agent and governance instructions"
+        }
+      ],
+      "dependencies": [
+        "templates/offer-one-pager.md"
+      ],
+      "evaluation": {
+        "status": "not_evaluated",
+        "score": null,
+        "records": []
+      },
+      "release_history": [],
+      "release_history_note": "Formal skill-level versions and release tags have not been recorded; repository Git history remains the change record."
+    },
+    {
+      "id": "evidence-first-product-design",
+      "name": "evidence-first-product-design",
+      "folder": "skills/evidence-first-product-design",
+      "description": "Translate a validated problem, research base, or institutional framework into a testable product brief, service journey, information architecture, and acceptance criteria. Use before building an app, dashboard, workflow, or paid pilot.",
+      "version": null,
+      "version_status": "no_skill_level_version_declared",
+      "maturity": "working",
+      "maintainer": {
+        "name": "dmorris0509-afk",
+        "basis": "GitHub repository owner",
+        "assignment_status": "individual_skill_steward_not_separately_confirmed"
+      },
+      "source_basis": [
+        {
+          "kind": "canonical_definition",
+          "path": "skills/evidence-first-product-design/SKILL.md",
+          "relationship": "current skill definition"
+        },
+        {
+          "kind": "shared_guidance",
+          "path": "AGENTS.md",
+          "relationship": "shared agent and governance instructions"
+        }
+      ],
+      "dependencies": [
+        "templates/product-brief.md"
+      ],
+      "evaluation": {
+        "status": "not_evaluated",
+        "score": null,
+        "records": []
+      },
+      "release_history": [],
+      "release_history_note": "Formal skill-level versions and release tags have not been recorded; repository Git history remains the change record."
+    },
+    {
+      "id": "continuity-system-builder",
+      "name": "continuity-system-builder",
+      "folder": "skills/continuity-system-builder",
+      "description": "Design, implement, or review systems that preserve institutional authority, assets, evidence, decisions, and reconstructability through organizational or technical change. Use for Continuity OS, CORI Alpha, registries, evidence engines, validation services, and related infrastructure.",
+      "version": null,
+      "version_status": "no_skill_level_version_declared",
+      "maturity": "working",
+      "maintainer": {
+        "name": "dmorris0509-afk",
+        "basis": "GitHub repository owner",
+        "assignment_status": "individual_skill_steward_not_separately_confirmed"
+      },
+      "source_basis": [
+        {
+          "kind": "canonical_definition",
+          "path": "skills/continuity-system-builder/SKILL.md",
+          "relationship": "current skill definition"
+        },
+        {
+          "kind": "shared_guidance",
+          "path": "AGENTS.md",
+          "relationship": "shared agent and governance instructions"
+        }
+      ],
+      "dependencies": [],
+      "evaluation": {
+        "status": "not_evaluated",
+        "score": null,
+        "records": []
+      },
+      "release_history": [],
+      "release_history_note": "Formal skill-level versions and release tags have not been recorded; repository Git history remains the change record."
+    },
+    {
+      "id": "premium-web-figma-design",
+      "name": "premium-web-figma-design",
+      "folder": "skills/premium-web-figma-design",
+      "description": "Create or improve premium websites, product landing pages, and structured Figma design systems for the user's real products and institutional offerings. Use when a buyer-facing site, pilot page, product UI, or Figma handoff is explicitly needed.",
+      "version": null,
+      "version_status": "no_skill_level_version_declared",
+      "maturity": "working",
+      "maintainer": {
+        "name": "dmorris0509-afk",
+        "basis": "GitHub repository owner",
+        "assignment_status": "individual_skill_steward_not_separately_confirmed"
+      },
+      "source_basis": [
+        {
+          "kind": "canonical_definition",
+          "path": "skills/premium-web-figma-design/SKILL.md",
+          "relationship": "current skill definition"
+        },
+        {
+          "kind": "shared_guidance",
+          "path": "AGENTS.md",
+          "relationship": "shared agent and governance instructions"
+        }
+      ],
+      "dependencies": [],
+      "evaluation": {
+        "status": "not_evaluated",
+        "score": null,
+        "records": []
+      },
+      "release_history": [],
+      "release_history_note": "Formal skill-level versions and release tags have not been recorded; repository Git history remains the change record."
+    },
+    {
+      "id": "city-dna-atlas",
+      "name": "city-dna-atlas",
+      "folder": "skills/city-dna-atlas",
+      "description": "Build evidence-led city, neighborhood, corridor, and district intelligence profiles for urban feasibility, regenerative infrastructure, and place-based planning. Use when developing a City DNA Atlas, place profile, or district-scale opportunity assessment.",
+      "version": null,
+      "version_status": "no_skill_level_version_declared",
+      "maturity": "working",
+      "maintainer": {
+        "name": "dmorris0509-afk",
+        "basis": "GitHub repository owner",
+        "assignment_status": "individual_skill_steward_not_separately_confirmed"
+      },
+      "source_basis": [
+        {
+          "kind": "canonical_definition",
+          "path": "skills/city-dna-atlas/SKILL.md",
+          "relationship": "current skill definition"
+        },
+        {
+          "kind": "shared_guidance",
+          "path": "AGENTS.md",
+          "relationship": "shared agent and governance instructions"
+        }
+      ],
+      "dependencies": [],
+      "evaluation": {
+        "status": "not_evaluated",
+        "score": null,
+        "records": []
+      },
+      "release_history": [],
+      "release_history_note": "Formal skill-level versions and release tags have not been recorded; repository Git history remains the change record."
+    },
+    {
+      "id": "research-to-decision-brief",
+      "name": "research-to-decision-brief",
+      "folder": "skills/research-to-decision-brief",
+      "description": "Convert supplied documents, technical sources, market evidence, or research into an auditable decision brief with precise citations, explicit uncertainty, and actionable implications. Use before making consequential claims or recommendations.",
+      "version": null,
+      "version_status": "no_skill_level_version_declared",
+      "maturity": "working",
+      "maintainer": {
+        "name": "dmorris0509-afk",
+        "basis": "GitHub repository owner",
+        "assignment_status": "individual_skill_steward_not_separately_confirmed"
+      },
+      "source_basis": [
+        {
+          "kind": "canonical_definition",
+          "path": "skills/research-to-decision-brief/SKILL.md",
+          "relationship": "current skill definition"
+        },
+        {
+          "kind": "shared_guidance",
+          "path": "AGENTS.md",
+          "relationship": "shared agent and governance instructions"
+        }
+      ],
+      "dependencies": [],
+      "evaluation": {
+        "status": "not_evaluated",
+        "score": null,
+        "records": []
+      },
+      "release_history": [],
+      "release_history_note": "Formal skill-level versions and release tags have not been recorded; repository Git history remains the change record."
+    }
+  ]
+}
