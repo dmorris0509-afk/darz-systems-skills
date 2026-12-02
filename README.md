@@ -65,7 +65,7 @@ This package does not create a repository, deploy software, publish content, or 
 - `skills/*/SKILL.md` — seven independent workflows, including Skill Foundry
 - `templates/` — product, offer, skill specification, and skill evaluation briefs
 - `registry/` — machine-readable skill index, JSON Schema, operating guide, and standard-library validator
-- `evaluations/` — skill reviews, local second-model reports, adjudication, and evaluation harnesses
+- `evaluations/` — skill reviews, local second-model reports, deterministic regression checks, synthetic task walkthroughs, and human-review packet
 - `install.sh` — local installer for Codex and Claude Code
 - `validate.sh` — package, metadata, registry, and path-alignment validator
 - `CHANGELOG.md` — release history

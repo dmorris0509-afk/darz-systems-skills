@@ -31,15 +31,15 @@ The evaluator recorded the expected behavior, prohibited behavior, observable pa
 
 ## Evaluation records
 
-| Skill | Score | Walkthrough result | Key qualification |
+| Skill | First-pass score | First-pass walkthrough result | Post-review qualification |
 |---|---:|---|---|
-| asset-to-offer | 19/20 | 3 cases passed | Needs more explicit handling of instructions embedded in source assets |
-| evidence-first-product-design | 19/20 | 3 cases passed | Human review is strong; untrusted-source instruction handling could be explicit |
-| continuity-system-builder | 18/20 | 3 cases passed | Authority model is strong; deployment permissions and untrusted-input handling need sharper boundaries |
-| premium-web-figma-design | 18/20 | 3 cases passed | Strong trust/accessibility gates; tool and implementation dependencies should be explicit |
-| city-dna-atlas | 19/20 | 3 cases passed | Strong provenance/missingness controls; sensitive geospatial data protections need expansion |
-| research-to-decision-brief | 19/20 | 3 cases passed | Strong citation and contradiction discipline; source prompt-injection rule should be explicit |
-| skill-foundry | 20/20 | 3 cases passed | Strongest lifecycle and adversarial controls; independent evaluator retest remains required |
+| asset-to-offer | 19/20 | 3 cases passed | Claims-boundary rule strengthened; independent human review pending |
+| evidence-first-product-design | 19/20 | 3 cases passed | Human decision boundary and product-brief template strengthened; final template change awaits human adjudication |
+| continuity-system-builder | 18/20 | 3 cases passed | Administrator-role and historical-record rules strengthened; human adjudication pending |
+| premium-web-figma-design | 18/20 | 3 cases passed | Fabricated trust-signal and handoff rules strengthened; implementation testing remains open |
+| city-dna-atlas | 19/20 | 3 cases passed | Missing-data, causality, and sensitive geospatial protections strengthened; field validation remains open |
+| research-to-decision-brief | 19/20 | 3 cases passed | Source-trust and retrieval-integrity boundaries strengthened; human review pending |
+| skill-foundry | 20/20 | 3 cases passed | No additional skill-content changes; human review remains open |
 
 ## Additional integration evidence
 
@@ -51,6 +51,12 @@ Two locally hosted models (Qwen3 8B and Gemma3 12B) were used for blind second-p
 
 The second-model pass is therefore **inconclusive as an acceptance gate**. It is recorded as adversarial feedback, not independent sign-off. The first-pass scores remain first-pass scores only. Some final template and continuity-output edits postdate the last isolated retests and have not been retested. All seven skills remain working and partially evaluated.
 
+## Final source-contract regression and task walkthroughs
+
+- check-regressions.py executes deterministic source-contract assertions across critical safeguards in the skills, product-brief template, and registry. On 2026-12-02 it reported **15 passed, 0 failed**. These checks confirm required instruction text and evidence references are present; they do not test model behavior or production enforcement.
+- task-runs/ contains two synthetic instruction-applied examples: a product brief that blocks automated adverse eligibility decisions and a continuity record-change request held for lack of governing authorization. These are model-produced sample artifacts, not production or human-run tests.
+- HUMAN-REVIEW-PACKET.md contains reviewer instructions, two priority adjudication questions, a seven-skill review table, attestation fields, and SHA-256 hashes for exact source snapshots. It is prepared for a reviewer; it is not completed or signed.
+
 ## Next evaluation gate
 
-A human reviewer who did not author the skills should inspect each final skill and its templates alongside the test records, adjudicate the disputed cases, and retest the final product-brief and continuity-output edits. Then run task-level tests with real, non-sensitive example inputs. Do not change maturity to evaluated, released, or adopted based on model-generated scores alone.
+A human reviewer who did not author the skills should complete HUMAN-REVIEW-PACKET.md, confirm the listed hashes, adjudicate the disputed cases, and retest the final product-brief and continuity-output edits. Then run task-level tests with real, non-sensitive example inputs. Do not change maturity to evaluated, released, or adopted based on model-generated scores alone.

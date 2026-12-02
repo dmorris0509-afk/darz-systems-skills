@@ -13,6 +13,8 @@
 - Added a mandatory human decision-boundary section to the product brief template and explicit record-integrity/succession outputs to the continuity skill.
 - Ran blind second-model reviews locally with Qwen3 8B and Gemma3 12B and recorded isolated critical-case retests. Their outputs were internally inconsistent, so adjudication is explicitly inconclusive and no skill maturity was promoted.
 - Added the adjudication report and local Ollama review harnesses; no paid external reviewer service was used.
+- Added 15 deterministic source-contract regression assertions and two synthetic task walkthroughs for the product human-decision boundary and continuity record preservation.
+- Prepared a hash-bound human-review packet; independent human adjudication remains outstanding.
 - Updated the root README to document the registry and its validation requirements.
 - Registry initialization preserves unknowns: separate skill-level versions and formal per-skill release records remain unrecorded; repository ownership is not treated as proof of an individual steward assignment.
 - This is working registry groundwork, not a ratified governance standard or a formal tagged release.

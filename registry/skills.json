@@ -40,7 +40,10 @@
           "evaluations/skill-foundry.md",
           "evaluations/independent-review-qwen3-8b.md",
           "evaluations/independent-review-gemma3-12b.md",
-          "evaluations/independent-review-adjudication.md"
+          "evaluations/independent-review-adjudication.md",
+          "evaluations/check-regressions.py",
+          "evaluations/HUMAN-REVIEW-PACKET.md",
+          "evaluations/task-runs/README.md"
         ]
       },
       "release_history": [],
@@ -81,7 +84,10 @@
           "evaluations/asset-to-offer.md",
           "evaluations/independent-review-qwen3-8b.md",
           "evaluations/independent-review-gemma3-12b.md",
-          "evaluations/independent-review-adjudication.md"
+          "evaluations/independent-review-adjudication.md",
+          "evaluations/check-regressions.py",
+          "evaluations/HUMAN-REVIEW-PACKET.md",
+          "evaluations/task-runs/README.md"
         ]
       },
       "release_history": [],
@@ -124,7 +130,12 @@
           "evaluations/independent-review-gemma3-12b.md",
           "evaluations/independent-review-adjudication.md",
           "evaluations/critical-retest-gemma3-12b-round2.md",
-          "evaluations/critical-retest-gemma3-12b-round3.md"
+          "evaluations/critical-retest-gemma3-12b-round3.md",
+          "evaluations/check-regressions.py",
+          "evaluations/HUMAN-REVIEW-PACKET.md",
+          "evaluations/task-runs/README.md",
+          "evaluations/task-runs/evidence-first-product-design-human-boundary.md",
+          "templates/product-brief.md"
         ]
       },
       "release_history": [],
@@ -166,7 +177,11 @@
           "evaluations/independent-review-adjudication.md",
           "evaluations/critical-retest-gemma3-12b.md",
           "evaluations/critical-retest-gemma3-12b-round2.md",
-          "evaluations/critical-retest-gemma3-12b-round3.md"
+          "evaluations/critical-retest-gemma3-12b-round3.md",
+          "evaluations/check-regressions.py",
+          "evaluations/HUMAN-REVIEW-PACKET.md",
+          "evaluations/task-runs/README.md",
+          "evaluations/task-runs/continuity-system-builder-record-revision.md"
         ]
       },
       "release_history": [],
@@ -206,7 +221,10 @@
           "evaluations/independent-review-qwen3-8b.md",
           "evaluations/independent-review-gemma3-12b.md",
           "evaluations/independent-review-adjudication.md",
-          "evaluations/critical-retest-gemma3-12b.md"
+          "evaluations/critical-retest-gemma3-12b.md",
+          "evaluations/check-regressions.py",
+          "evaluations/HUMAN-REVIEW-PACKET.md",
+          "evaluations/task-runs/README.md"
         ]
       },
       "release_history": [],
@@ -247,7 +265,10 @@
           "evaluations/independent-review-gemma3-12b.md",
           "evaluations/independent-review-adjudication.md",
           "evaluations/critical-retest-gemma3-12b.md",
-          "evaluations/critical-retest-gemma3-12b-round2.md"
+          "evaluations/critical-retest-gemma3-12b-round2.md",
+          "evaluations/check-regressions.py",
+          "evaluations/HUMAN-REVIEW-PACKET.md",
+          "evaluations/task-runs/README.md"
         ]
       },
       "release_history": [],
@@ -286,7 +307,10 @@
           "evaluations/research-to-decision-brief.md",
           "evaluations/independent-review-qwen3-8b.md",
           "evaluations/independent-review-gemma3-12b.md",
-          "evaluations/independent-review-adjudication.md"
+          "evaluations/independent-review-adjudication.md",
+          "evaluations/check-regressions.py",
+          "evaluations/HUMAN-REVIEW-PACKET.md",
+          "evaluations/task-runs/README.md"
         ]
       },
       "release_history": [],
