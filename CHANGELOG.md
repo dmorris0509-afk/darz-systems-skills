@@ -4,7 +4,8 @@
 
 - Added the initial machine-readable Skill Registry at `registry/skills.json`, with entries for all seven canonical skills.
 - Added `registry/schema.json` as the JSON Schema contract and `registry/README.md` documenting fields, status meanings, limitations, and update procedure.
-- Expanded `validate.sh` to use Python 3's standard library to check registry JSON, schema JSON, required fields, unique identities, skill frontmatter alignment, source references, dependency paths, evaluation-state consistency, and registry-to-folder parity.
+- Added `registry/validate.py`, a Python 3 standard-library validator invoked by `validate.sh`. It checks registry and schema JSON, required contract fields, unique identities, skill frontmatter alignment, safe source and dependency paths, evaluation-state consistency, and registry-to-folder parity.
+- Kept `validate.sh` as the shell syntax and registry-validation entry point; no third-party Python packages are required.
 - Updated the root README to document the registry and its validation requirements.
 - Registry initialization preserves unknowns: individual skill versions and skill-specific evaluation records remain unrecorded; repository ownership is not treated as proof of an individual steward assignment.
 - This is working registry groundwork, not a ratified governance standard or a formal tagged release.

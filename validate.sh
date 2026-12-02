@@ -15,4 +15,4 @@ command -v python3 >/dev/null 2>&1 || { echo "Python 3 is required for registry 
 
 bash -n "$ROOT/install.sh"
 bash -n "$ROOT/validate.sh"
-python3 "$ROOT/registry/validate.py" "$ROOT"
+PYTHONDONTWRITEBYTECODE=1 python3 "$ROOT/registry/validate.py" "$ROOT"

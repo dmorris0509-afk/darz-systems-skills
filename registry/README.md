@@ -14,6 +14,7 @@ The registry is an inventory and control surface. It does not independently prov
 
 - `skills.json` — current machine-readable registry entries
 - `schema.json` — JSON Schema contract for registry shape and field types
+- `validate.py` — standard-library validation logic invoked by the root `validate.sh`
 - `../templates/skill-spec.md` — authoring specification template
 - `../templates/skill-evaluation.md` — evaluation record template
 - `../skills/skill-foundry/SKILL.md` — workflow for creating and maintaining skills
@@ -49,7 +50,7 @@ When a skill is created or changed:
 2. Update the matching `skills.json` entry: description, version state, maturity, sources, dependencies, evaluation evidence, and release record as appropriate.
 3. Add or update an evaluation record using `templates/skill-evaluation.md`. Only mark evaluation as executed when the tests were actually run and evidence was captured.
 4. Add a release-history item only when the skill-specific release event, version, date, commit, and scope are known.
-5. Validate JSON syntax and schema conformance, check that every registry entry maps to exactly one skill directory, and confirm that every skill directory has exactly one registry entry.
+5. Run the built-in validator to check JSON syntax, the repository-defined registry contract, metadata alignment, safe source and dependency paths, and registry-to-folder parity.
 6. Commit the registry and skill changes together where practical, so the record and implementation remain aligned.
 
 ## Status discipline
@@ -70,7 +71,7 @@ Run from the repository root:
 bash validate.sh
 ```
 
-The validator checks the registry JSON, required fields, unique skill identities, canonical file paths, metadata alignment with each skill's frontmatter, declared dependency paths, and agreement between registered skills and actual skill folders.
+The standard-library validator checks JSON syntax, the declared draft-2020-12 schema contract and required fields, unique skill identities, canonical file paths, exact alignment with each skill's frontmatter, safe source and dependency paths, evaluation-state consistency, and agreement between registered skills and actual skill folders. It implements the repository's current checks; it is not a general-purpose implementation of every JSON Schema keyword.
 
 ## Boundaries
 
