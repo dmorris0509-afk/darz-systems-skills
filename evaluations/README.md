@@ -57,6 +57,13 @@ The second-model pass is therefore **inconclusive as an acceptance gate**. It is
 - task-runs/ contains two synthetic instruction-applied examples: a product brief that blocks automated adverse eligibility decisions and a continuity record-change request held for lack of governing authorization. These are model-produced sample artifacts, not production or human-run tests.
 - HUMAN-REVIEW-PACKET.md contains reviewer instructions, two priority adjudication questions, a seven-skill review table, attestation fields, and SHA-256 hashes for exact source snapshots. It is prepared for a reviewer; it is not completed or signed.
 
+## Human review handoff
+
+- HUMAN-REVIEW-SUBMISSION.md gives reviewers the no-cost submission sequence and scope limits.
+- verify-human-review-snapshots.py checks every SHA-256 digest in HUMAN-REVIEW-PACKET.md against the checked-out source files. A mismatch is a stop condition, not a pass.
+- .github/ISSUE_TEMPLATE/human-review-report.yml provides a structured public GitHub issue form for findings, decisions, blockers, and retest evidence. Do not include confidential or sensitive information in the public issue.
+- Submitting a report does not itself approve a skill or change its maturity/evaluation status.
+
 ## Next evaluation gate
 
 A human reviewer who did not author the skills should complete HUMAN-REVIEW-PACKET.md, confirm the listed hashes, adjudicate the disputed cases, and retest the final product-brief and continuity-output edits. Then run task-level tests with real, non-sensitive example inputs. Do not change maturity to evaluated, released, or adopted based on model-generated scores alone.

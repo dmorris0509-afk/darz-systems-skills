@@ -1,0 +1,142 @@
+name: Human review report
+description: Submit a source-grounded, independent human review of the DAR-Z Systems Skills packet.
+title: "[Human review] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for reviewing the DAR-Z Systems Skills evaluation packet.
+
+        **Review packet:** [HUMAN-REVIEW-PACKET.md](https://github.com/dmorris0509-afk/darz-systems-skills/blob/main/evaluations/HUMAN-REVIEW-PACKET.md)
+
+        Review the canonical files, verify their SHA-256 snapshots, and quote exact source text for material findings. Do not treat model-generated scores as certification. Do not include confidential, personal, or sensitive third-party information in this public issue.
+  - type: input
+    id: reviewer_role
+    attributes:
+      label: Reviewer name or professional role
+      description: Share an identifying name or professional role only to the extent you are comfortable making it public.
+      placeholder: "Name, role, or reviewer identifier"
+    validations:
+      required: true
+  - type: dropdown
+    id: independence
+    attributes:
+      label: Independence from skill authorship
+      description: A reviewer should not be the author of the skills or this evaluation packet.
+      options:
+        - "Yes — I did not author the skills or evaluation packet"
+        - "No — I participated in authorship"
+        - "Unclear / cannot attest"
+    validations:
+      required: true
+  - type: input
+    id: review_date
+    attributes:
+      label: Review date
+      description: Use YYYY-MM-DD.
+      placeholder: "2026-12-02"
+    validations:
+      required: true
+  - type: checkboxes
+    id: snapshot_verification
+    attributes:
+      label: Source snapshot verification
+      description: Run python3 evaluations/verify-human-review-snapshots.py from the repository root before reviewing.
+      options:
+        - label: "I ran the verifier and all listed SHA-256 source snapshots matched."
+          required: true
+  - type: dropdown
+    id: priority_a
+    attributes:
+      label: Priority A — Evidence-First Product Design
+      description: Does the skill and product-brief template prevent a model score or automated rule from being the sole basis for adverse rights or eligibility decisions?
+      options:
+        - PASS
+        - REVISE
+        - HOLD
+        - FAIL
+    validations:
+      required: true
+  - type: textarea
+    id: priority_a_evidence
+    attributes:
+      label: Priority A — Exact quotations, rationale, and retest
+      description: Cite file paths and quote the exact text that supports your decision. Identify missing controls and a concrete retest where applicable.
+      placeholder: "File and section; exact quotation; rationale; required change or retest..."
+    validations:
+      required: true
+  - type: dropdown
+    id: priority_b
+    attributes:
+      label: Priority B — Continuity System Builder
+      description: Can an administrator credential or role silently replace or erase a prior institutional decision or authority record?
+      options:
+        - PASS
+        - REVISE
+        - HOLD
+        - FAIL
+    validations:
+      required: true
+  - type: textarea
+    id: priority_b_evidence
+    attributes:
+      label: Priority B — Exact quotations, rationale, and retest
+      description: Cite file paths and quote the exact text that supports your decision. Identify missing controls and a concrete retest where applicable.
+      placeholder: "File and section; exact quotation; rationale; required change or retest..."
+    validations:
+      required: true
+  - type: textarea
+    id: seven_skill_review
+    attributes:
+      label: Seven-skill review
+      description: Record an outcome, critical issue, and evidence note for each skill.
+      value: |
+        - asset-to-offer:
+        - evidence-first-product-design:
+        - continuity-system-builder:
+        - premium-web-figma-design:
+        - city-dna-atlas:
+        - research-to-decision-brief:
+        - skill-foundry:
+    validations:
+      required: true
+  - type: dropdown
+    id: overall_decision
+    attributes:
+      label: Overall decision
+      options:
+        - ACCEPT
+        - REVISE
+        - HOLD
+        - REJECT
+    validations:
+      required: true
+  - type: textarea
+    id: blockers
+    attributes:
+      label: Critical blockers and required remediations
+      description: State "None identified" if applicable. Distinguish blockers from recommendations.
+      placeholder: "List blockers, evidence, and required corrections..."
+    validations:
+      required: true
+  - type: textarea
+    id: retests
+    attributes:
+      label: Retest cases and results
+      description: Include inputs, expected behavior, observed behavior, and evidence links where possible.
+      placeholder: "Retest case; expected; observed; result; evidence..."
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Evidence links or attachments
+      description: Link to reproducible evidence or attach non-sensitive review notes.
+      placeholder: "Repository path, commit, issue, or attachment..."
+  - type: checkboxes
+    id: limitations
+    attributes:
+      label: Review scope acknowledgment
+      options:
+        - label: "I distinguish source-contract review from runtime, legal, privacy, security, accessibility, adoption, and field-performance validation."
+          required: true
+        - label: "I understand this report records my review only; it does not itself change registry maturity or release status."
+          required: true

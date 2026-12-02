@@ -90,6 +90,16 @@ Blind local reviews using Qwen3 8B and Gemma3 12B were performed on the MacBook.
 | evaluations/critical-retest-gemma3-12b-round3.md | a6a4ca2d53ecd981057c43ac06adea458b21b493f5d606a96e52cec7b612e087 |
 | evaluations/check-regressions.py | ff99d2cf33a6dbdfdd078c3e4f1ca04c60d1b54f92e32221402e368d10ae35fe |
 
+## Submitting the review
+
+Verify the exact source files from the repository root with:
+
+```sh
+python3 evaluations/verify-human-review-snapshots.py
+```
+
+Proceed only when all listed hashes match. Follow [HUMAN-REVIEW-SUBMISSION.md](HUMAN-REVIEW-SUBMISSION.md) to submit a structured report through the GitHub Human review report issue form. The issue form is public; do not include confidential or sensitive information. If issue forms are unavailable, submit a completed review packet as a pull request. A submitted report is evidence for adjudication, not automatic acceptance or a maturity change.
+
 ## Final reviewer attestation
 
 - Reviewer name / role: 

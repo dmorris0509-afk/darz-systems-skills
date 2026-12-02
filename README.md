@@ -55,6 +55,10 @@ The installer copies skill folders and refuses to overwrite existing same-named 
 5. Use continuity or city-atlas skills only when the paid or validated work requires them.
 6. Use `skill-foundry` when a repeatable workflow is ready to become a maintained skill.
 
+## Independent human review
+
+The review packet and handoff guide are in `evaluations/`. Reviewers can verify the packet's exact source snapshots with `python3 evaluations/verify-human-review-snapshots.py` and submit findings through the GitHub Human review report issue form. Review submission is not automatic approval; all seven skills remain `working` and `partially_evaluated` until review evidence is assessed and status is deliberately updated.
+
 ## Boundaries
 
 This package does not create a repository, deploy software, publish content, or install itself. A skill output is not proof of implementation, validation, funding, certification, or adoption. Distinguish proposed, documented, implemented, tested, released, and ratified states. Skill evaluation scores support review but are not guarantees of reliability.

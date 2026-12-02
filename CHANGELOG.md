@@ -18,6 +18,7 @@
 - Updated the root README to document the registry and its validation requirements.
 - Registry initialization preserves unknowns: separate skill-level versions and formal per-skill release records remain unrecorded; repository ownership is not treated as proof of an individual steward assignment.
 - This is working registry groundwork, not a ratified governance standard or a formal tagged release.
+- Added a hash-verification script, reviewer submission guide, and structured GitHub human-review issue form; human adjudication remains outstanding.
 
 ## 0.2.0 — 2026-12-02
 
